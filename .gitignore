@@ -1,0 +1,5 @@
+cleanup_log_optimized.txt
+__pycache__/
+*.pyc
+*.pyo
+.env
